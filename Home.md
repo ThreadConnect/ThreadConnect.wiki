@@ -32,5 +32,5 @@ ThreadConnect is designed to scale-out through the use of clustering many nodes 
 ThreadConnect is also designed to scale-up and down in a very flexible manner. In terms of increasing throughput from the standpoint of the ThreadConnect framework, it is possible to increase the number of concurrent tasks on the processor under the Scheduling tab when configuring. This allows more processes to execute simultaneously, providing greater throughput. On the other side of the spectrum, you can perfectly scale ThreadConnect down to be suitable to run on edge devices where a small footprint is desired due to limited hardware resources. To specifically solve the first mile data collection challenge and edge use cases, you can find more details.
 
 # Quality Features
-|```Critical to Quality Parameters | ```Description` |
+|`Critical to Quality Parameters` | `Description` |
 |-------------------------------|-------------|
