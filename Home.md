@@ -3,6 +3,7 @@ ThreadConnect is an integration product, built to automate the flow of data betw
 ThreadConnect can also work with Predix services for data aggregation, data orchestration and transformations for different business use cases. It supports native connectivity through different protocols, abstracting the complexity to connect to Enterprise ERPs. Easy to use graphical interface helps developers and business users assemble the flows rapidly which helps in developer productivity.
 
 # Features
+---------------------------
 ## Flow Management
 ### •	Guaranteed Delivery
 A core philosophy of ThreadConnect has been that even at very high scale, guaranteed delivery is a must. This is achieved through effective use of a purpose-built persistent write-ahead log and content repository. Together they are designed in such a way as to allow for very high transaction rates, effective load-spreading, copy-on-write, and play to the strengths of traditional disk read/writes.
