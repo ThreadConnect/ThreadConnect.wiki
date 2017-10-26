@@ -14,7 +14,7 @@ ThreadConnect allows the setting of one or more prioritization schemes for how d
 There are points of a dataflow where the data is absolutely critical and it is loss intolerant. There are also times when it must be processed and delivered within seconds to be of any value. ThreadConnect enables the fine-grained flow specific configuration of these concerns.
 ## Ease of Use
 ### •	Visual Command and Control
-Dataflows can become quite complex. Being able to visualize those flows and express them visually can help greatly to reduce that complexity and to identify areas that need to be simplified. ThreadConnect enables not only the visual establishment of dataflows but it does so in real-time. Rather than being design and deploy it is much more like molding clay. If you make a change to the dataflow that change immediately takes effect. Changes are fine-grained and isolated to the affected components. You don’t need to stop an entire flow or set of flows just to make some specific modification.
+Dataflows can become quite complex. Being able to visualize those flows and express them visually can help greatly to reduce that complexity and to identify areas that need to be simplified. ThreadConnect enables not only the visual establishment of dataflows but it does so in real-time. Rather than being *design and deploy* it is much more like molding clay. If you make a change to the dataflow that change immediately takes effect. Changes are fine-grained and isolated to the affected components. You don’t need to stop an entire flow or set of flows just to make some specific modification.
 ### •	Flow Templates
 Dataflows tend to be highly pattern oriented and while there are often many different ways to solve a problem, it helps greatly to be able to share those best practices. Templates allow subject matter experts to build and publish their flow designs, allowing others to collaborate on them and benefiting from them as well.
 ### •	Data Provenance
@@ -32,5 +32,5 @@ ThreadConnect is designed to scale-out through the use of clustering many nodes 
 ThreadConnect is also designed to scale-up and down in a very flexible manner. In terms of increasing throughput from the standpoint of the ThreadConnect framework, it is possible to increase the number of concurrent tasks on the processor under the Scheduling tab when configuring. This allows more processes to execute simultaneously, providing greater throughput. On the other side of the spectrum, you can perfectly scale ThreadConnect down to be suitable to run on edge devices where a small footprint is desired due to limited hardware resources. To specifically solve the first mile data collection challenge and edge use cases, you can find more details.
 
 # Quality Features
-|Critical to Quality Parameters | Description |
+|`Critical to Quality Parameters` | `Description` |
 |-------------------------------|-------------|
