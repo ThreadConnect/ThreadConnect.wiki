@@ -16,19 +16,19 @@ There are points of a dataflow where the data is absolutely critical and it is l
 ### •	Visual Command and Control
 Dataflows can become quite complex. Being able to visualize those flows and express them visually can help greatly to reduce that complexity and to identify areas that need to be simplified. ThreadConnect enables not only the visual establishment of dataflows but it does so in real-time. Rather than being _design and deploy _it is much more like molding clay. If you make a change to the dataflow that change immediately takes effect. Changes are fine-grained and isolated to the affected components. You don’t need to stop an entire flow or set of flows just to make some specific modification.
 ### •	Flow Templates
-Dataflows tend to be highly pattern oriented and while there are often many different ways to solve a problem, it helps greatly to be able to share those best practices. Templates allow subject matter experts to build and publish their flow designs, allowing oxlthers to collaborate on them and benefiting from them as well.
-###•	Data Provenance
+Dataflows tend to be highly pattern oriented and while there are often many different ways to solve a problem, it helps greatly to be able to share those best practices. Templates allow subject matter experts to build and publish their flow designs, allowing others to collaborate on them and benefiting from them as well.
+### •	Data Provenance
 ThreadConnect automatically records, indexes, and makes available provenance data as objects flow through the system even across fan-in, fan-out, transformations, and more. This information becomes extremely critical in supporting compliance, troubleshooting, optimization, and other scenarios.
-###•	Recovery / Recording a rolling buffer of fine-grained history
+### •	Recovery / Recording a rolling buffer of fine-grained history
 ThreadConnect content repository is designed to act as a rolling buffer of history. Data is removed only as it ages off the content repository or as space is needed. This combined with the data provenance capability makes for an incredibly useful basis to enable click-to-content, download of content, and replay, all at a specific point in an object’s lifecycle which can even span generations.
-##Security
-###•	System to System
+## Security
+ ### •	System to System
 A dataflow is only as good as it is secure. ThreadConnect at every point in a dataflow offers secure exchange through the use of protocols with encryption such as 2-way SSL. In addition, ThreadConnect enables the flow to encrypt and decrypt content and use shared-keys or other mechanisms on either side of the sender/recipient equation.
-###•	User to System
+### •	User to System
 ThreadConnect enables 2-Way SSL authentication and provides pluggable authorization so that it can properly control a user’s access and at particular levels (read-only, dataflow manager, admin). If a user enters a sensitive property like a password into the flow, it is immediately encrypted server side and never again exposed on the client side even in its encrypted form.
-###•	Scale-out (Clustering)
+### •	Scale-out (Clustering)
 ThreadConnect is designed to scale-out through the use of clustering many nodes together as described above. If a single node is provisioned and configured to handle hundreds of MB per second, then a modest cluster could be configured to handle GB per second. This then brings about interesting challenges of load balancing and fail-over between ThreadConnect and the systems from which it gets data. Use of asynchronous queuing based protocols like messaging services, Kafka, etc., can help. 
-###•	Scale-up & down
+### •	Scale-up & down
 ThreadConnect is also designed to scale-up and down in a very flexible manner. In terms of increasing throughput from the standpoint of the ThreadConnect framework, it is possible to increase the number of concurrent tasks on the processor under the Scheduling tab when configuring. This allows more processes to execute simultaneously, providing greater throughput. On the other side of the spectrum, you can perfectly scale ThreadConnect down to be suitable to run on edge devices where a small footprint is desired due to limited hardware resources. To specifically solve the first mile data collection challenge and edge use cases, you can find more details.
 
 
