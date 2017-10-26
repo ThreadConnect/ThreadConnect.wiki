@@ -6,7 +6,7 @@ ThreadConnect can also work with Predix services for data aggregation, data orch
 ## Flow Management
 ### •	Guaranteed Delivery
 A core philosophy of ThreadConnect has been that even at very high scale, guaranteed delivery is a must. This is achieved through effective use of a purpose-built persistent write-ahead log and content repository. Together they are designed in such a way as to allow for very high transaction rates, effective load-spreading, copy-on-write, and play to the strengths of traditional disk read/writes.
-### •	Data Buffering w/ Back Pressure and Pressure Release
+###  •	Data Buffering w/ Back Pressure and Pressure Release
 ThreadConnect supports buffering of all queued data as well as the ability to provide back pressure as those queues reach specified limits or to age off data as it reaches a specified age (its value has perished).
 ### •	Prioritized Queuing
 ThreadConnect allows the setting of one or more prioritization schemes for how data is retrieved from a queue. The default is oldest first, but there are times when data should be pulled newest first, largest first, or some other custom scheme.
