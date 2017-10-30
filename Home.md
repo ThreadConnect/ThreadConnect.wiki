@@ -35,7 +35,6 @@ ThreadConnect is also designed to scale-up and down in a very flexible manner. I
 |Critical to Quality Parameters | Description|
 |---|----
 |Light Weight | It has a very small and lightweight footprint |
-|---|----
 |Scalable | It easily scales up/down horizontally via cluster |
 |---|----
 |Ease/Fast to Develop/Deploy | It has a web based user interface for design/develop|
