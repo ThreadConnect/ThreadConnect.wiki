@@ -33,20 +33,20 @@ ThreadConnect is also designed to scale-up and down in a very flexible manner. I
 
 # Quality Features
 |Critical to Quality Parameters | Description| 
-|-
+|-------------------------------|------------|
 |Light Weight | It has a very small and lightweight footprint| 
-|-
+|-------------------------------|------------|
 |Scalable | It easily scales up/down horizontally via cluster|
-|-
+|-------------------------------|------------|
 |Ease/Fast to Develop/Deploy | It has a web based user interface for design/develop|
-|-
-|Cost- Effective || It is cost effective; pay-per-use subscription model|
-|-
-|Highly Configurable || It is highly configurable along several dimensions of Quality of Service|
-|-
+|-------------------------------|------------|
+|Cost- Effective | It is cost effective; pay-per-use subscription model|
+|-------------------------------|------------|
+|Highly Configurable | It is highly configurable along several dimensions of Quality of Service|
+|-------------------------------|------------|
 |Cloud Native | It is cloud native / agnostic|
-|-
+|-------------------------------|------------|
 |Visibility of Data Flow | It enables comprehensive data monitoring|
-|-
+|-------------------------------|------------|
 |Security  | It enables and manages security centrally including authentication and authorization |
-|-
+|-------------------------------|------------|
