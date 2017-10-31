@@ -52,7 +52,7 @@ SAAS (Software as a Service), is provided as a list of reusable business API’s
 ## Examples
 - ThreadConnect is used to connect ERP systems with platforms allowing for online business to businesses selling.
 - Threadconnect works with cloud based web application to on premise data sources.  It invokes REST API’s hosted by ThreadConnect middleware, which in turn communicates natively with SAP Business API’s (BAPI) and intermediate documents (IDOCS) to retrieve the data.
-ThreadConnect is currently working with an application which estimates repair schedules for machine parts and turbines that foresee schedules for finance and billing departments. As well as, seeking to work on an application to replace legacy systems to register assets to replace attributes.
+- ThreadConnect is currently working with an application which estimates repair schedules for machine parts and turbines that foresee schedules for finance and billing departments. As well as, seeking to work on an application to replace legacy systems to register assets to replace attributes.
 and billing departments.
 ## FAQ
 What does ThreadConnect provide that other integration tools do not?
