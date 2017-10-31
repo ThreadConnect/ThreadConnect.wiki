@@ -1,6 +1,6 @@
 # What is ThreadConnect?
 ThreadConnect is an integration product, built to automate the flow of data between systems. It’s an efficient and extensible platform for building powerful and scalable integrations and orchestrations across cloud applications through configurable connectors. This provides an ability to help quickly integrate with APIs and native calls on devices, machines, services, and cloud applications. Currently ThreadConnect Integration Platform is offered as a service (IPAAS). As an IPAAS service, developers can rapidly build data flows and integrations using 200+ connectors.
-ThreadConnect can also work with Predix services for data aggregation, data orchestration and transformations for different business use cases. It supports native connectivity through different protocols, abstracting the complexity to connect to Enterprise ERPs. Easy to use graphical interface helps developers and business users assemble the flows rapidly which helps in developer productivity.
+ThreadConnect can also work with cloud services for data aggregation, data orchestration and transformations for different business use cases. It supports native connectivity through different protocols, abstracting the complexity to connect to Enterprise ERPs. Easy to use graphical interface helps developers and business users assemble the flows rapidly which helps in developer productivity.
 
 # Features
 ## Flow Management
@@ -42,3 +42,26 @@ ThreadConnect is also designed to scale-up and down in a very flexible manner. I
 |Cloud Native | It is cloud native / agnostic|
 |Visibility of Data Flow | It enables comprehensive data monitoring|
 |Security  | It enables and manages security centrally including authentication and authorization |
+
+## ThreadConnect Offerings in cloud
+## IPAAS
+ThreadConnect is an integration product, built to automate the flow of data between systems. It’s a very efficient and extensible platform for building powerful and scalable integrations and orchestrations across cloud applications through configurable connectors. This provides an ability to help quickly integrate with APIs on devices, machines, services, and cloud applications and communicate natively to ERPs.  ThreadConnect Integration Platform can be seen as a service (IPAAS). As a IPAAS service, developers can rapidly build data flows and integrations using 200+ connectors. 
+ThreadConnect can also work with cloud services for data aggregation, data orchestration and transformations for different business use cases. It supports native connectivity through different protocols, abstracting the complexity to connect to Enterprise ERPs.
+## SAAS 
+SAAS (Software as a Service), is provided as a list of reusable business API’s that clients can subscribe to provide and enable particular business functionality.
+## Examples
+- ThreadConnect is used to connect ERP systems with platforms allowing for online business to businesses selling.
+- Threadconnect works with cloud based web application to on premise data sources.  It invokes REST API’s hosted by ThreadConnect middleware, which in turn communicates natively with SAP Business API’s (BAPI) and intermediate documents (IDOCS) to retrieve the data.
+ThreadConnect is currently working with an application which estimates repair schedules for machine parts and turbines that foresee schedules for finance and billing departments. As well as, seeking to work on an application to replace legacy systems to register assets to replace attributes.
+and billing departments.
+## FAQ
+What does ThreadConnect provide that other integration tools do not?
+
+How to create a custom processor?
+
+How to create a template?
+
+What are the minimum requirements to run ThreadConnect?
+
+If we need to fetch the partial data from SAP ERP to the could via ThreadConnect, what is the total work we need to do?
+
