@@ -57,6 +57,12 @@ and billing departments.
 ## FAQ
 How is ThreadConnect different compared to other integration platforms?
 
+What support does ThreadConnect offer?
+
+How can I contact customer support?
+
+
+
 
 
 
