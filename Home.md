@@ -66,13 +66,13 @@ ThreadConnect offers the following:
 -  Visibility of Data Flow 
 -  Security     
 
-What pre-requisites do I need to use ThreadConnect?
-Luckily, the platform comes with all requisites all you do is install the platform. 
+**What pre-requisites do I need to use ThreadConnect?**
+|Luckily, the platform comes with all requisites all you do is install the platform. 
 
-What support does ThreadConnect offer?
-ThreadConnect offers around the clock support as well as information that further help explain what the product can do and can help.
-How do I contact customer support?
-You can send an email to the following link and team-member will be happy to help.
+**What support does ThreadConnect offer?**
+|ThreadConnect offers around the clock support as well as information that further help explain what the product can do and can help.
+**How do I contact customer support?**
+|You can send an email to the following link and team-member will be happy to help.
 
 
 
